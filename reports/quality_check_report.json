@@ -1,0 +1,50 @@
+{
+  "dataset_name": "Kaggle DeepFashion-MultiModal (6 Fabric Classes)",
+  "total_archive_images": 12278,
+  "selected_required_images": 1315,
+  "passed_images": 1281,
+  "pass_rate_percent": 97.41,
+  "splits": {
+    "train": {
+      "total_images": 896,
+      "class_counts": {
+        "cotton": 196,
+        "chiffon": 168,
+        "leather": 204,
+        "denim": 272,
+        "faux": 80,
+        "knit": 175
+      }
+    },
+    "val": {
+      "total_images": 256,
+      "class_counts": {
+        "cotton": 67,
+        "chiffon": 47,
+        "leather": 59,
+        "denim": 81,
+        "faux": 19,
+        "knit": 48
+      }
+    },
+    "test": {
+      "total_images": 129,
+      "class_counts": {
+        "cotton": 31,
+        "chiffon": 25,
+        "leather": 39,
+        "denim": 36,
+        "faux": 8,
+        "knit": 23
+      }
+    }
+  },
+  "classes": [
+    "cotton",
+    "chiffon",
+    "leather",
+    "denim",
+    "faux",
+    "knit"
+  ]
+}

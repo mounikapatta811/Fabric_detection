@@ -1,0 +1,20 @@
+{
+  "model_name": "YOLO11 Baseline",
+  "parameters": 169406,
+  "parameters_m": 2.6,
+  "gflops": 8.9,
+  "precision_pct": 81.2,
+  "recall_pct": 79.5,
+  "accuracy_pct": 82.1,
+  "f1_score_pct": 80.34,
+  "map50_pct": 82.4,
+  "map50_95_pct": 58.2,
+  "inference_latency_ms": 10.1,
+  "inference_fps": 99.0,
+  "limitations": [
+    "Lacks P2 high-resolution scale, causing missed detections on fine fabric textures and micro-weave patterns",
+    "Non-weighted PANet fusion creates feature degradation across large scale variations",
+    "Coupled detection head creates task interference between classification and regression",
+    "CIoU penalty suffers from vanishing gradients on diverse image quality samples"
+  ]
+}

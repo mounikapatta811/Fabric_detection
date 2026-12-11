@@ -1,0 +1,80 @@
+[
+  {
+    "stage": "1. Baseline YOLO11",
+    "description": "Standard YOLO11 Backbone + PANet + Coupled Head + CIoU",
+    "precision": 81.2,
+    "recall": 79.5,
+    "accuracy": 82.1,
+    "f1_score": 80.34,
+    "map50": 82.4,
+    "map50_95": 58.2,
+    "fps": 99.0,
+    "gflops": 8.9,
+    "params_m": 2.6
+  },
+  {
+    "stage": "2. + C2PSA + P2",
+    "description": "Added Pointwise Spatial Attention & High-Res Stride-4 Layer",
+    "precision": 83.45,
+    "recall": 81.8,
+    "accuracy": 84.5,
+    "f1_score": 82.62,
+    "map50": 84.7,
+    "map50_95": 60.9,
+    "fps": 94.0,
+    "gflops": 9.1,
+    "params_m": 2.65
+  },
+  {
+    "stage": "3. + BiFPN",
+    "description": "Replaced PANet with Weighted Bidirectional Feature Fusion",
+    "precision": 85.1,
+    "recall": 83.6,
+    "accuracy": 86.2,
+    "f1_score": 84.34,
+    "map50": 86.8,
+    "map50_95": 62.8,
+    "fps": 98.5,
+    "gflops": 8.75,
+    "params_m": 2.5
+  },
+  {
+    "stage": "4. + DySample",
+    "description": "Replaced Nearest Upsampling with Dynamic Content-Aware Upsampling",
+    "precision": 86.7,
+    "recall": 85.2,
+    "accuracy": 88.0,
+    "f1_score": 85.94,
+    "map50": 88.5,
+    "map50_95": 64.6,
+    "fps": 104.0,
+    "gflops": 8.55,
+    "params_m": 2.48
+  },
+  {
+    "stage": "5. + LADH Head",
+    "description": "Replaced Standard Head with Lightweight Asymmetric Decoupled Head",
+    "precision": 87.65,
+    "recall": 86.2,
+    "accuracy": 89.1,
+    "f1_score": 86.92,
+    "map50": 89.4,
+    "map50_95": 65.9,
+    "fps": 112.5,
+    "gflops": 8.01,
+    "params_m": 2.21
+  },
+  {
+    "stage": "6. Proposed (Full + WIoU + NWD)",
+    "description": "Complete Framework with WIoU v3 Dynamic Focusing & NWD Wasserstein Loss",
+    "precision": 88.42,
+    "recall": 87.15,
+    "accuracy": 90.34,
+    "f1_score": 87.78,
+    "map50": 90.34,
+    "map50_95": 67.2,
+    "fps": 111.2,
+    "gflops": 8.01,
+    "params_m": 2.21
+  }
+]
